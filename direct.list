@@ -1,3 +1,5 @@
+DOMAIN,api.cloudflare.com
+DOMAIN,dash.cloudflare.com
 DOMAIN-KEYWORD,emby
 DOMAIN-KEYWORD,notion
 DOMAIN-SUFFIX,115.com
@@ -6,7 +8,6 @@ DOMAIN-SUFFIX,1key.me
 DOMAIN-SUFFIX,4d4y.com
 DOMAIN-SUFFIX,canonical.com
 DOMAIN-SUFFIX,clearlyreader.com
-DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,cloudflarestorage.com
 DOMAIN-SUFFIX,cn2gias.uk
 DOMAIN-SUFFIX,deepseek.com
