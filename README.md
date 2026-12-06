@@ -39,4 +39,4 @@
 - `direct.list`
 - `proxy.list`
 
-_Last update: 2026-12-05 05:43:38 UTC_
+_Last update: 2026-12-06 05:27:50 UTC_
